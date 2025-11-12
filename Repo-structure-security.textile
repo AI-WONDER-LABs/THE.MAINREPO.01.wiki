@@ -1,0 +1,20 @@
+apps/
+├─ frontend/
+│  ├─ pages/
+│  │  ├─ index.js
+│  │  ├─ wonderspace.js
+│  │  └─ _app.js
+│  ├─ packages/core/apiClient.js
+│  └─ package.json
+│
+└─ backend/
+   ├─ routes/analyze.js
+   ├─ routes/projects.js
+   ├─ routes/auth.js
+   ├─ middleware/authMiddleware.js
+   ├─ db/supabaseClient.js
+   ├─ server.js
+   ├─ worker.js
+   ├─ package.json
+   └─ .env
+db/schema.sql. 
