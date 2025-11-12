@@ -1,0 +1,7 @@
+const API_BASE = "/api";
+
+export const api = {
+  analyze: async (text, token) => { ... },
+  getProjects: async (token) => { ... },
+  saveProject: async (project, token) => { ... }
+};* 
